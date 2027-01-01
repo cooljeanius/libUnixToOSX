@@ -390,7 +390,6 @@ gl_ALL_FUNC_UMBRELLAS_META_UMBRELLA
 AC_MSG_CHECKING([for miscellaneous other functions...])
 AC_MSG_RESULT([... .. . ])
 AC_CHECK_FUNCS([GetDriveType])dnl
-  ## avoid printing "(cached)" a bunch of times:
 AC_CHECK_FUNCS_IF_NOT_CACHED([__fpending __freadptrinc _NSGetExecutablePath \
                               abort btowc close dup2 fchdir fstatfs ftruncate \
                               getcwd getdelim getmnt getmntinfo getpagesize \
