@@ -1,11 +1,3 @@
-dnl# AC_CHECK_FUNCS_IF_NOT_CACHED([FUNCTION...])
-dnl# Reuse cached results while still defining available functions.
-AC_DEFUN([AC_CHECK_FUNCS_IF_NOT_CACHED],[
-  for ac_FUNC_to_check in $1; do
-    AC_CHECK_FUNCS([${ac_FUNC_to_check}])
-  done
-])dnl
-
 dnl# keep all umbrella macros in alphabetical order, please.
 
 dnl# checks related to alloca():

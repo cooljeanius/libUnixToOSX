@@ -41336,29 +41336,150 @@ fi
 printf %s "checking for miscellaneous other headers...... " >&6; }
 { printf '%s\n' "$as_me:${as_lineno-$LINENO}: result: ... .. . " >&5
 printf '%s\n' "... .. . " >&6; }
-
-
-  for ac_HEADER_to_check in bp-sym.h errno.h fcntl.h features.h \
-                                getopt.h inttypes.h langinfo.h mach-o/dyld.h \
-                                math.h poll.h search.h stdio.h stdio_ext.h \
-                                sys/fs_types.h sys/ioctl.h sys/param.h \
-                                sys/socket.h sys/statvfs.h sys/time.h \
-                                sys/vfs.h termios.h unistd.h xlocale.h \
-                                wchar.h; do
-    for ac_header in ${ac_HEADER_to_check}
-do :
-  as_ac_Header=`printf '%s\n' "ac_cv_header_$ac_header" | sed "$as_sed_sh"`
-ac_fn_c_check_header_compile "$LINENO" "$ac_header" "$as_ac_Header" "$ac_includes_default"
-if eval test \"x\$"$as_ac_Header"\" = x"yes"
+ac_fn_c_check_header_compile "$LINENO" "bp-sym.h" "ac_cv_header_bp_sym_h" "$ac_includes_default"
+if test "x$ac_cv_header_bp_sym_h" = xyes
 then :
-  cat >>confdefs.h <<_ACEOF
-#define `printf '%s\n' "HAVE_$ac_header" | sed "$as_sed_cpp"` 1
-_ACEOF
+  printf '%s\n' "#define HAVE_BP_SYM_H 1" >>confdefs.h
 
 fi
+ac_fn_c_check_header_compile "$LINENO" "errno.h" "ac_cv_header_errno_h" "$ac_includes_default"
+if test "x$ac_cv_header_errno_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_ERRNO_H 1" >>confdefs.h
 
-done
-  done
+fi
+ac_fn_c_check_header_compile "$LINENO" "fcntl.h" "ac_cv_header_fcntl_h" "$ac_includes_default"
+if test "x$ac_cv_header_fcntl_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_FCNTL_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "features.h" "ac_cv_header_features_h" "$ac_includes_default"
+if test "x$ac_cv_header_features_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_FEATURES_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "getopt.h" "ac_cv_header_getopt_h" "$ac_includes_default"
+if test "x$ac_cv_header_getopt_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_GETOPT_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "inttypes.h" "ac_cv_header_inttypes_h" "$ac_includes_default"
+if test "x$ac_cv_header_inttypes_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_INTTYPES_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "langinfo.h" "ac_cv_header_langinfo_h" "$ac_includes_default"
+if test "x$ac_cv_header_langinfo_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_LANGINFO_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "mach-o/dyld.h" "ac_cv_header_mach_o_dyld_h" "$ac_includes_default"
+if test "x$ac_cv_header_mach_o_dyld_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_MACH_O_DYLD_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "math.h" "ac_cv_header_math_h" "$ac_includes_default"
+if test "x$ac_cv_header_math_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_MATH_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "poll.h" "ac_cv_header_poll_h" "$ac_includes_default"
+if test "x$ac_cv_header_poll_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_POLL_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "search.h" "ac_cv_header_search_h" "$ac_includes_default"
+if test "x$ac_cv_header_search_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SEARCH_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "stdio.h" "ac_cv_header_stdio_h" "$ac_includes_default"
+if test "x$ac_cv_header_stdio_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_STDIO_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "stdio_ext.h" "ac_cv_header_stdio_ext_h" "$ac_includes_default"
+if test "x$ac_cv_header_stdio_ext_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_STDIO_EXT_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "sys/fs_types.h" "ac_cv_header_sys_fs_types_h" "$ac_includes_default"
+if test "x$ac_cv_header_sys_fs_types_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SYS_FS_TYPES_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "sys/ioctl.h" "ac_cv_header_sys_ioctl_h" "$ac_includes_default"
+if test "x$ac_cv_header_sys_ioctl_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SYS_IOCTL_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "sys/param.h" "ac_cv_header_sys_param_h" "$ac_includes_default"
+if test "x$ac_cv_header_sys_param_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SYS_PARAM_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "sys/socket.h" "ac_cv_header_sys_socket_h" "$ac_includes_default"
+if test "x$ac_cv_header_sys_socket_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SYS_SOCKET_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "sys/statvfs.h" "ac_cv_header_sys_statvfs_h" "$ac_includes_default"
+if test "x$ac_cv_header_sys_statvfs_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SYS_STATVFS_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "sys/time.h" "ac_cv_header_sys_time_h" "$ac_includes_default"
+if test "x$ac_cv_header_sys_time_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SYS_TIME_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "sys/vfs.h" "ac_cv_header_sys_vfs_h" "$ac_includes_default"
+if test "x$ac_cv_header_sys_vfs_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_SYS_VFS_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "termios.h" "ac_cv_header_termios_h" "$ac_includes_default"
+if test "x$ac_cv_header_termios_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_TERMIOS_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "unistd.h" "ac_cv_header_unistd_h" "$ac_includes_default"
+if test "x$ac_cv_header_unistd_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_UNISTD_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "xlocale.h" "ac_cv_header_xlocale_h" "$ac_includes_default"
+if test "x$ac_cv_header_xlocale_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_XLOCALE_H 1" >>confdefs.h
+
+fi
+ac_fn_c_check_header_compile "$LINENO" "wchar.h" "ac_cv_header_wchar_h" "$ac_includes_default"
+if test "x$ac_cv_header_wchar_h" = xyes
+then :
+  printf '%s\n' "#define HAVE_WCHAR_H 1" >>confdefs.h
+
+fi
   ## now regular header checks:
 ac_fn_c_check_header_compile "$LINENO" "_types/_nl_item.h" "ac_cv_header__types__nl_item_h" "$ac_includes_default"
 if test "x$ac_cv_header__types__nl_item_h" = xyes
@@ -61527,25 +61648,156 @@ then :
   printf '%s\n' "#define HAVE_GETDRIVETYPE 1" >>confdefs.h
 
 fi
-  for ac_FUNC_to_check in __fpending __freadptrinc _NSGetExecutablePath \
-                              abort btowc close dup2 fchdir fstatfs ftruncate \
-                              getcwd getdelim getmnt getmntinfo getpagesize \
-                              ioctl listmntent memchr mempcpy pipe2 pathconf \
-                              setenv setlocale snprintf strndup; do
-  for ac_func in ${ac_FUNC_to_check}
-do :
-  as_ac_var=`printf '%s\n' "ac_cv_func_$ac_func" | sed "$as_sed_sh"`
-ac_fn_c_check_func "$LINENO" "$ac_func" "$as_ac_var"
-if eval test \"x\$"$as_ac_var"\" = x"yes"
+ac_fn_c_check_func "$LINENO" "__fpending" "ac_cv_func___fpending"
+if test "x$ac_cv_func___fpending" = xyes
 then :
-  cat >>confdefs.h <<_ACEOF
-#define `printf '%s\n' "HAVE_$ac_func" | sed "$as_sed_cpp"` 1
-_ACEOF
+  printf '%s\n' "#define HAVE___FPENDING 1" >>confdefs.h
 
 fi
+ac_fn_c_check_func "$LINENO" "__freadptrinc" "ac_cv_func___freadptrinc"
+if test "x$ac_cv_func___freadptrinc" = xyes
+then :
+  printf '%s\n' "#define HAVE___FREADPTRINC 1" >>confdefs.h
 
-done
-  done
+fi
+ac_fn_c_check_func "$LINENO" "_NSGetExecutablePath" "ac_cv_func__NSGetExecutablePath"
+if test "x$ac_cv_func__NSGetExecutablePath" = xyes
+then :
+  printf '%s\n' "#define HAVE__NSGETEXECUTABLEPATH 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "abort" "ac_cv_func_abort"
+if test "x$ac_cv_func_abort" = xyes
+then :
+  printf '%s\n' "#define HAVE_ABORT 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "btowc" "ac_cv_func_btowc"
+if test "x$ac_cv_func_btowc" = xyes
+then :
+  printf '%s\n' "#define HAVE_BTOWC 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "close" "ac_cv_func_close"
+if test "x$ac_cv_func_close" = xyes
+then :
+  printf '%s\n' "#define HAVE_CLOSE 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "dup2" "ac_cv_func_dup2"
+if test "x$ac_cv_func_dup2" = xyes
+then :
+  printf '%s\n' "#define HAVE_DUP2 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "fchdir" "ac_cv_func_fchdir"
+if test "x$ac_cv_func_fchdir" = xyes
+then :
+  printf '%s\n' "#define HAVE_FCHDIR 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "fstatfs" "ac_cv_func_fstatfs"
+if test "x$ac_cv_func_fstatfs" = xyes
+then :
+  printf '%s\n' "#define HAVE_FSTATFS 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "ftruncate" "ac_cv_func_ftruncate"
+if test "x$ac_cv_func_ftruncate" = xyes
+then :
+  printf '%s\n' "#define HAVE_FTRUNCATE 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "getcwd" "ac_cv_func_getcwd"
+if test "x$ac_cv_func_getcwd" = xyes
+then :
+  printf '%s\n' "#define HAVE_GETCWD 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "getdelim" "ac_cv_func_getdelim"
+if test "x$ac_cv_func_getdelim" = xyes
+then :
+  printf '%s\n' "#define HAVE_GETDELIM 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "getmnt" "ac_cv_func_getmnt"
+if test "x$ac_cv_func_getmnt" = xyes
+then :
+  printf '%s\n' "#define HAVE_GETMNT 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "getmntinfo" "ac_cv_func_getmntinfo"
+if test "x$ac_cv_func_getmntinfo" = xyes
+then :
+  printf '%s\n' "#define HAVE_GETMNTINFO 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "getpagesize" "ac_cv_func_getpagesize"
+if test "x$ac_cv_func_getpagesize" = xyes
+then :
+  printf '%s\n' "#define HAVE_GETPAGESIZE 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "ioctl" "ac_cv_func_ioctl"
+if test "x$ac_cv_func_ioctl" = xyes
+then :
+  printf '%s\n' "#define HAVE_IOCTL 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "listmntent" "ac_cv_func_listmntent"
+if test "x$ac_cv_func_listmntent" = xyes
+then :
+  printf '%s\n' "#define HAVE_LISTMNTENT 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "memchr" "ac_cv_func_memchr"
+if test "x$ac_cv_func_memchr" = xyes
+then :
+  printf '%s\n' "#define HAVE_MEMCHR 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "mempcpy" "ac_cv_func_mempcpy"
+if test "x$ac_cv_func_mempcpy" = xyes
+then :
+  printf '%s\n' "#define HAVE_MEMPCPY 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "pipe2" "ac_cv_func_pipe2"
+if test "x$ac_cv_func_pipe2" = xyes
+then :
+  printf '%s\n' "#define HAVE_PIPE2 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "pathconf" "ac_cv_func_pathconf"
+if test "x$ac_cv_func_pathconf" = xyes
+then :
+  printf '%s\n' "#define HAVE_PATHCONF 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "setenv" "ac_cv_func_setenv"
+if test "x$ac_cv_func_setenv" = xyes
+then :
+  printf '%s\n' "#define HAVE_SETENV 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "setlocale" "ac_cv_func_setlocale"
+if test "x$ac_cv_func_setlocale" = xyes
+then :
+  printf '%s\n' "#define HAVE_SETLOCALE 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "snprintf" "ac_cv_func_snprintf"
+if test "x$ac_cv_func_snprintf" = xyes
+then :
+  printf '%s\n' "#define HAVE_SNPRINTF 1" >>confdefs.h
+
+fi
+ac_fn_c_check_func "$LINENO" "strndup" "ac_cv_func_strndup"
+if test "x$ac_cv_func_strndup" = xyes
+then :
+  printf '%s\n' "#define HAVE_STRNDUP 1" >>confdefs.h
+
+fi
 
 
 
@@ -62143,23 +62395,18 @@ then :
   printf '%s\n' "#define HAVE_CFSTRINGREF 1" >>confdefs.h
 
 fi
-
-  for ac_FUNC_to_check in CFLocaleCopyCurrent \
-                              CFPreferencesCopyAppValue; do
-  for ac_func in ${ac_FUNC_to_check}
-do :
-  as_ac_var=`printf '%s\n' "ac_cv_func_$ac_func" | sed "$as_sed_sh"`
-ac_fn_c_check_func "$LINENO" "$ac_func" "$as_ac_var"
-if eval test \"x\$"$as_ac_var"\" = x"yes"
+ac_fn_c_check_func "$LINENO" "CFLocaleCopyCurrent" "ac_cv_func_CFLocaleCopyCurrent"
+if test "x$ac_cv_func_CFLocaleCopyCurrent" = xyes
 then :
-  cat >>confdefs.h <<_ACEOF
-#define `printf '%s\n' "HAVE_$ac_func" | sed "$as_sed_cpp"` 1
-_ACEOF
+  printf '%s\n' "#define HAVE_CFLOCALECOPYCURRENT 1" >>confdefs.h
 
 fi
+ac_fn_c_check_func "$LINENO" "CFPreferencesCopyAppValue" "ac_cv_func_CFPreferencesCopyAppValue"
+if test "x$ac_cv_func_CFPreferencesCopyAppValue" = xyes
+then :
+  printf '%s\n' "#define HAVE_CFPREFERENCESCOPYAPPVALUE 1" >>confdefs.h
 
-done
-  done
+fi
   ## functions that we might want replacements for, but do not have the
   ## source files to replace them yet:
 unset ac_cv_func_catgets

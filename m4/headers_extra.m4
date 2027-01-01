@@ -1,12 +1,3 @@
-dnl# AC_CHECK_HEADERS_IF_NOT_CACHED([HEADER-FILE...])
-dnl# Reuse cached results while still defining available headers.
-AC_DEFUN([AC_CHECK_HEADERS_IF_NOT_CACHED],[
-  AC_REQUIRE([AC_HEADER_STDC])
-  for ac_HEADER_to_check in $1; do
-    AC_CHECK_HEADERS([${ac_HEADER_to_check}])
-  done
-])
-
 AC_DEFUN([AC_HEADER_UMBRELLA],[
   AC_REQUIRE([AC_SYS_POSIX_TERMIOS])dnl
   AC_REQUIRE([AC_HEADER_ASSERT])dnl

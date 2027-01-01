@@ -262,7 +262,7 @@ AC_HEADER_UMBRELLA
 gl_HEADER_UMBRELLA
 AC_MSG_CHECKING([for miscellaneous other headers...])
 AC_MSG_RESULT([... .. . ])
-AC_CHECK_HEADERS_IF_NOT_CACHED([bp-sym.h errno.h fcntl.h features.h \
+AC_CHECK_HEADERS([bp-sym.h errno.h fcntl.h features.h \
                                 getopt.h inttypes.h langinfo.h mach-o/dyld.h \
                                 math.h poll.h search.h stdio.h stdio_ext.h \
                                 sys/fs_types.h sys/ioctl.h sys/param.h \
@@ -390,7 +390,7 @@ gl_ALL_FUNC_UMBRELLAS_META_UMBRELLA
 AC_MSG_CHECKING([for miscellaneous other functions...])
 AC_MSG_RESULT([... .. . ])
 AC_CHECK_FUNCS([GetDriveType])dnl
-AC_CHECK_FUNCS_IF_NOT_CACHED([__fpending __freadptrinc _NSGetExecutablePath \
+AC_CHECK_FUNCS([__fpending __freadptrinc _NSGetExecutablePath \
                               abort btowc close dup2 fchdir fstatfs ftruncate \
                               getcwd getdelim getmnt getmntinfo getpagesize \
                               ioctl listmntent memchr mempcpy pipe2 pathconf \
@@ -425,7 +425,7 @@ AC_CHECK_FUNCS([CFBundleCopyLocalizedString CFGetTypeID \
                 CFStringCreateMutable CFStringGetCString \
                 CFStringGetSystemEncoding CFStringGetTypeID \
                 CFStringRef])dnl
-AC_CHECK_FUNCS_IF_NOT_CACHED([CFLocaleCopyCurrent \
+AC_CHECK_FUNCS([CFLocaleCopyCurrent \
                               CFPreferencesCopyAppValue])dnl
   ## functions that we might want replacements for, but do not have the
   ## source files to replace them yet:
