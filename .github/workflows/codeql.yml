@@ -146,7 +146,7 @@ jobs:
         CODEQL_EXTRACTOR_CPP_AUTOINSTALL_DEPENDENCIES: 'false'
 
     - name: Upload configure logs
-      if: ${{ always() && matrix.language == 'c-cpp' }}
+      if: ${{ always() && matrix.language == 'c-cpp' && matrix.build-mode != 'none' }}
       uses: actions/upload-artifact@v7.0.2
       with:
         name: configure-logs-${{ matrix.os }}
