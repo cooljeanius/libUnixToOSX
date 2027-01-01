@@ -146,3 +146,13 @@ jobs:
       env:
         MAKEFLAGS: -ki
         CODEQL_EXTRACTOR_CPP_AUTOINSTALL_DEPENDENCIES: 'false'
+
+    - name: Upload configure logs
+      if: ${{ always() && matrix.language == 'c-cpp' }}
+      uses: actions/upload-artifact@v7.0.2
+      with:
+        name: configure-logs-${{ matrix.os }}
+        path: |
+          config.log
+          argp/argp-standalone-1.3/config.log
+        if-no-files-found: warn
