@@ -58,9 +58,10 @@ jobs:
           build-mode: none
         - language: c-cpp
           build-mode: autobuild
+        - language: c-cpp
+          build-mode: none
         os:
         - 'macos-latest'
-        - 'macos-15-intel'
         - 'ubuntu-latest'
         # CodeQL supports the following values keywords for 'language':
         # 'c-cpp', 'csharp', 'go', 'java-kotlin', 'javascript-typescript', 'python', 'ruby', 'swift'
