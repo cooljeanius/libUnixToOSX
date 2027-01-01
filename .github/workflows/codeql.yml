@@ -119,6 +119,39 @@ jobs:
         # https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/configuring-code-scanning#using-queries-in-ql-packs
         # queries: security-extended,security-and-quality
 
+    - name: Prepare configure cache
+      if: ${{ matrix.language == 'c-cpp' && matrix.build-mode == 'autobuild' }}
+      id: configure-cache
+      shell: bash
+      run: |
+        printf '%s\n' \
+          'if test "$cache_file" = /dev/null; then' \
+          '  cache_file="$CODEQL_CONFIG_CACHE"' \
+          'fi' > "$RUNNER_TEMP/codeql-config.site"
+        echo "CONFIG_SITE=$RUNNER_TEMP/codeql-config.site" >> "$GITHUB_ENV"
+        echo "CODEQL_CONFIG_CACHE=$RUNNER_TEMP/codeql-config.cache" >> "$GITHUB_ENV"
+        {
+          printf '%s\n' "$ImageOS" "$ImageVersion" "$RUNNER_OS" "$RUNNER_ARCH"
+          uname -smr
+          gcc --version
+          if command -v clang >/dev/null; then clang --version; fi
+          if test "$RUNNER_OS" = macOS; then
+            xcodebuild -version
+            xcrun --show-sdk-version
+            brew list --versions
+          else
+            dpkg-query -W -f='${binary:Package}=${Version}\n'
+          fi
+        } > "$RUNNER_TEMP/codeql-config-environment"
+        echo "environment=$(shasum -a 256 "$RUNNER_TEMP/codeql-config-environment" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+
+    - name: Cache configure results
+      if: ${{ matrix.language == 'c-cpp' && matrix.build-mode == 'autobuild' }}
+      uses: actions/cache@v6.1.0
+      with:
+        path: ${{ runner.temp }}/codeql-config.cache
+        key: configure-v1-${{ matrix.os }}-${{ steps.configure-cache.outputs.environment }}-${{ hashFiles('**', '.github/workflows/codeql.yml') }}
+
     # If the analyze step fails for one of the languages you are analyzing with
     # "We were unable to automatically build your code", modify the matrix above
     # to set the build mode to "manual" for that language. Then modify this step
